@@ -1,0 +1,2 @@
+package com.hospital.controller;import jakarta.servlet.http.*;import jakarta.servlet.annotation.WebServlet;import java.io.*;import java.util.Objects;
+@WebServlet("/logout") public class LogoutServlet extends HttpServlet {protected void doPost(HttpServletRequest q,HttpServletResponse p)throws IOException{if(!Objects.equals(q.getSession().getAttribute("csrf"),q.getParameter("csrf"))){p.sendError(403);return;}q.getSession().invalidate();p.sendRedirect(q.getContextPath()+"/login.jsp");}}

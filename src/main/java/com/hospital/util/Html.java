@@ -1,0 +1,1 @@
+package com.hospital.util;public class Html{public static String e(Object v){return v==null?"":v.toString().replace("&","&amp;").replace("<","&lt;").replace(">","&gt;").replace("\"","&quot;").replace("'","&#39;");}}
