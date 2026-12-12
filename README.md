@@ -1,8 +1,10 @@
-Hospital Management System
+# Hospital Management System
 
-A web-based Hospital Management System developed using Java, JSP, Servlets, JDBC, MySQL, and Maven. The application helps manage hospital operations, patient information, clinical records, laboratory services, and billing through an organized dashboard.
+A web-based Hospital Management System developed using Java, JSP, Servlets, JDBC, MySQL, and Maven.
 
-Features
+The application helps manage hospital operations through an organized dashboard, including patient records, staff, appointments, clinical services, laboratory operations, and billing.
+
+## Features
 
 - User login and registration
 - Role and user management
@@ -16,56 +18,44 @@ Features
 - Laboratory test and order management
 - Invoice and payment management
 
-Technologies Used
+## Technologies Used
 
 - Java
 - JSP and Servlets
 - JDBC
 - MySQL
 - HTML and CSS
-- Apache Tomcat 10.1
+- Apache Tomcat
 - Maven
-- Eclipse IDE
+- Git and GitHub
 
-Project Structure
+## Project Screenshots
 
-HospitalManagementSystem/
-├── src/
-│   └── main/
-│       ├── java/
-│       │   └── com/hospital/
-│       │       ├── controller/
-│       │       ├── dao/
-│       │       ├── filter/
-│       │       ├── model/
-│       │       └── util/
-│       ├── resources/
-│       └── webapp/
-│           ├── css/
-│           ├── WEB-INF/
-│           ├── login.jsp
-│           ├── register.jsp
-│           └── index.jsp
-├── pom.xml
-└── README.md
+### Hospital Management Dashboard
 
-How to Run
+![Hospital Dashboard](Screenshot%202026-12-13%20011448.png)
+
+### Dashboard View
+
+![Dashboard View](Screenshot%202026-12-13%20011511.png)
+
+## Project Structure
+
+- `src/main/java` – Java source code
+- `src/main/webapp` – JSP pages and web resources
+- `src/main/webapp/css` – CSS stylesheets
+- `src/main/webapp/WEB-INF` – Web configuration and protected views
+
+## How to Run
 
 1. Clone this repository.
-2. Import the project into Eclipse as an existing Maven project.
-3. Configure MySQL and create the hospital database.
-4. Configure the database connection in "DBConnection.java" using your local database credentials.
-5. Resolve Maven dependencies.
-6. Configure Apache Tomcat 10.1.
-7. Run the project on the Tomcat server.
-8. Open the application in your browser.
+2. Import the project into Eclipse as a Maven project.
+3. Configure MySQL and the database connection.
+4. Run the project on Apache Tomcat.
+5. Open the application in your browser.
 
-Project Purpose
+## Author
 
-This project was developed to gain practical experience in Java web application development, database connectivity, CRUD operations, and hospital management workflows.
+**Sakshi Jagtap**
 
-Author
-
-Sakshi Jagtap
-
-GitHub: "SakshiDev24" (https://github.com/SakshiDev24)
+GitHub: [SakshiDev24](https://github.com/SakshiDev24)
