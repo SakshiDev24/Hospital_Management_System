@@ -49,10 +49,12 @@ The application helps manage hospital operations through an organized dashboard,
 ## How to Run
 
 1. Clone this repository.
-2. Import the project into Eclipse as a Maven project.
-3. Configure MySQL and the database connection.
-4. Run the project on Apache Tomcat.
-5. Open the application in your browser.
+2. Import the project into Eclipse as an Existing Maven Project.
+3. Configure Apache Tomcat 10.1.
+4. Create the MySQL database using the provided database schema.
+5. Update the database connection details in DBConnection.java.
+6. Run the project on Tomcat.
+7. Open the application in your browser.
 
 ## Author
 
